@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}Login · Buddy's Garage{% endblock %}
+{% block public_content %}<div class="login-wrap"><form method="post" class="login-card">
+<input type="hidden" name="csrf_token" value="{{csrf_token()}}">
+<div class="text-center mb-4"><i class="bi bi-wrench-adjustable-circle display-4 text-primary"></i><h3 class="mt-2">Buddy's Garage</h3><p class="text-muted">Management System</p></div>
+{% with messages=get_flashed_messages(with_categories=true) %}{% for category,message in messages %}<div class="alert alert-{{category}}">{{message}}</div>{% endfor %}{% endwith %}
+<label class="form-label">Username</label><input class="form-control mb-3" name="username" required autofocus>
+<label class="form-label">Password</label><input class="form-control mb-4" type="password" name="password" required>
+<button class="btn btn-primary w-100">Sign in</button></form></div>{% endblock %}
