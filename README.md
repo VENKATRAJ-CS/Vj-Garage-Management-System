@@ -87,3 +87,11 @@ Use a virtual environment, install requirements, configure `.env` with a product
 gunicorn -w 3 -b 127.0.0.1:8000 run:app
 ```
 Serve static files through Nginx or Flask during initial deployment. Back up the database and uploads regularly.
+
+
+
+https://vj-garage-management-system-production.up.railway.app/
+
+user name ; ADMIN, VENKAT
+PASSWORD: Kgcas@123456789
+
